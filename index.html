@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product Review Sentiment Analyzer</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+    <div class="card">
+        <h1 class="gradient-text">Product Review Analyzer</h1>
+        <p class="subtitle">Analyze customer sentiment using NLP</p>
+
+        <textarea id="review" placeholder="Enter product review here..."></textarea>
+        <button id="analyzeBtn">Analyze Sentiment</button>
+
+        <div id="result"></div>
+    </div>
+</div>
+
+<!-- ✅ JS FILE ONLY -->
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

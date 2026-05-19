@@ -1,0 +1,123 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+/* ===== PAGE BASE ===== */
+body {
+    margin: 0;
+    height: 100vh;
+    background: #0b0b0b;
+    color: #e5e7eb;
+}
+
+/* ===== BACKGROUND GLOW ===== */
+.background {
+    position: fixed;
+    inset: 0;
+    background:
+        radial-gradient(circle at 20% 10%, rgba(59,130,246,0.35), transparent 40%),
+        radial-gradient(circle at 80% 20%, rgba(34,197,94,0.35), transparent 45%);
+    filter: blur(120px);
+    z-index: -1;
+}
+
+/* ===== CENTER ===== */
+.container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ===== CARD ===== */
+.card {
+    width: 420px;
+    padding: 36px;
+    border-radius: 22px;
+    background: rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(22px);
+    border: 1px solid rgba(255,255,255,0.08);
+    text-align: center;
+    box-shadow: 0 40px 80px rgba(0,0,0,0.9);
+}
+
+/* ===== TITLE ===== */
+.gradient-text {
+    font-size: 32px;
+    font-weight: 800;
+    background: linear-gradient(90deg, #3b82f6, #22c55e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 10px;
+}
+
+/* ===== SUBTITLE ===== */
+.subtitle {
+    font-size: 14px;
+    color: #9ca3af;
+    margin-bottom: 24px;
+}
+
+/* ===== TEXTAREA ===== */
+textarea {
+    width: 100%;
+    height: 110px;
+    padding: 16px;
+    border-radius: 14px;
+    border: 1px solid #1f2937;
+    outline: none;
+    resize: none;
+
+    background: #111827;
+    color: #e5e7eb;
+
+    font-size: 14px;
+}
+
+textarea::placeholder {
+    color: #9ca3af;
+}
+
+/* ===== BUTTON ===== */
+button {
+    width: 100%;
+    margin-top: 18px;
+    padding: 15px;
+    border-radius: 16px;
+    border: none;
+    cursor: pointer;
+
+    font-weight: 700;
+    font-size: 15px;
+
+    background: linear-gradient(90deg, #3b82f6, #22c55e);
+    color: white;
+
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 12px 30px rgba(34,197,94,0.25);
+}
+
+/* ===== RESULT TEXT ===== */
+#result {
+    margin-top: 22px;
+    font-weight: 700;
+    font-size: 17px;
+}
+
+/* ===== COLOR CODED RESULT ===== */
+#result.positive {
+    color: #22c55e;   /* green */
+}
+
+#result.negative {
+    color: #ef4444;   /* red */
+}
+
+#result.neutral {
+    color: #9ca3af;   /* grey */
+}
